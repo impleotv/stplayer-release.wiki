@@ -1,3 +1,4 @@
 StPlayer
 
-[[Installing player|Installing]].
+* [[Installing player|Installing]].
+* [[Getting a license|License]].
