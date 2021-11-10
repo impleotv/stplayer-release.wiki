@@ -1,5 +1,5 @@
 # Home
-**StPlayer™** is a cost effective standalone viewer for ISR imagery presentation and analysis.  
+**StPlayer™** - a standalone viewer for FMV.  
 More info [here](https://www.impleotv.com/content/stplayer/help/index.html).
 
 * [[Installing player|Installing]].
