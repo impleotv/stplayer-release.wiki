@@ -1,1 +1,3 @@
-# StPlayer
+StPlayer
+
+[[Installing player|Installing]].
