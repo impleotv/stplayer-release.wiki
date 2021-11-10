@@ -1,7 +1,4 @@
 # Home
 
-## Installing
-
-
-
-## Getting license
+* [[Installing player|Installing]].
+* [[Getting a license|License]].
